@@ -1,0 +1,95 @@
+[
+  {
+    "id": "1",
+    "title": "Trending Blockbusters",
+    "data": [
+      {
+        "id": "media-1",
+        "image": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+        "type": "MOVIE"
+      },
+      {
+        "id": "media-2",
+        "image": "https://image.tmdb.org/t/p/w500/gh2bmprLtUQ8oXCSluzfqaicyrm.jpg",
+        "type": "MOVIE"
+      },
+      {
+        "id": "media-3",
+        "image": "https://image.tmdb.org/t/p/w500/5weKu49pzJCt06OPpjvT80efnQj.jpg",
+        "type": "MOVIE"
+      },
+      {
+        "id": "media-4",
+        "image": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+        "type": "MOVIE"
+      },
+      {
+        "id": "media-5",
+        "image": "https://image.tmdb.org/t/p/w500/gPbM0MK8CP8A174rmUwGsADNYKD.jpg",
+        "type": "MOVIE"
+      },
+      {
+        "id": "media-6",
+        "image": "https://image.tmdb.org/t/p/w500/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+        "type": "MOVIE"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Must-Watch Series 2025",
+    "data": [
+      {
+        "id": "media-7",
+        "image": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+        "type": "TV_SERIES"
+      },
+      {
+        "id": "media-8",
+        "image": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+        "type": "TV_SERIES"
+      },
+      {
+        "id": "media-9",
+        "image": "https://image.tmdb.org/t/p/w500/voHUmluYmKyleFkTu3lOXQG702u.jpg",
+        "type": "TV_SERIES"
+      },
+      {
+        "id": "media-10",
+        "image": "https://image.tmdb.org/t/p/w500/z2yahl2uefxDCl0nogcRBstwruJ.jpg",
+        "type": "TV_SERIES"
+      },
+      {
+        "id": "media-11",
+        "image": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+        "type": "TV_SERIES"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Fresh Picks For You",
+    "data": [
+      {
+        "id": "media-12",
+        "image": "https://image.tmdb.org/t/p/w500/8uUU2pxm6IYZw8UgnKJyx7Dqwu9.jpg",
+        "type": "MOVIE"
+      },
+      {
+        "id": "media-13",
+        "image": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+        "type": "TV_SERIES"
+      },
+      {
+        "id": "media-14",
+        "image": "https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg",
+        "type": "MOVIE"
+      },
+       {
+        "id": "media-15",
+        "image": "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+        "type": "MOVIE"
+      }
+    ]
+  }
+]

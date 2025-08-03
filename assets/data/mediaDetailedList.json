@@ -1,0 +1,439 @@
+[
+  {
+    "id": "media-1",
+    "type": "MOVIE",
+    "title": "Avatar: The Way of Water",
+    "description": "Jake Sully and Ney'tiri have formed a family and are doing everything to stay together.",
+    "releaseYear": 2022,
+    "ageRestriction": "13+",
+    "duration": 192,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+  },
+  {
+    "id": "media-2",
+    "type": "MOVIE",
+    "title": "John Wick: Chapter 4",
+    "description": "John Wick uncovers a path to defeating The High Table, but must face a new enemy with powerful alliances.",
+    "releaseYear": 2023,
+    "ageRestriction": "18+",
+    "duration": 169,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/gh2bmprLtUQ8oXCSluzfqaicyrm.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+  },
+  {
+    "id": "media-3",
+    "type": "MOVIE",
+    "title": "Spider-Man: No Way Home",
+    "description": "Peter Parker seeks Doctor Strange's help to make his identity secret again, leading to multiverse chaos.",
+    "releaseYear": 2021,
+    "ageRestriction": "13+",
+    "duration": 148,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/5weKu49pzJCt06OPpjvT80efnQj.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+  },
+  {
+    "id": "media-4",
+    "type": "MOVIE",
+    "title": "Black Panther: Wakanda Forever",
+    "description": "The people of Wakanda fight to protect their home after the death of King T'Challa.",
+    "releaseYear": 2022,
+    "ageRestriction": "13+",
+    "duration": 161,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "media-5",
+    "type": "MOVIE",
+    "title": "Transformers: Rise of the Beasts",
+    "description": "A new faction of Transformers joins the Autobots as a global battle begins.",
+    "releaseYear": 2023,
+    "ageRestriction": "13+",
+    "duration": 127,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/gPbM0MK8CP8A174rmUwGsADNYKD.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+  },
+  {
+    "id": "media-6",
+    "type": "MOVIE",
+    "title": "The Flash",
+    "description": "Barry Allen travels back in time to change events, but altering the past has unintended consequences.",
+    "releaseYear": 2023,
+    "ageRestriction": "PG-13",
+    "duration": 144,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+  },
+ {
+    "id": "media-7",
+    "type": "TV_SERIES",
+    "title": "Stranger Things",
+    "description": "A group of young friends witness supernatural forces and secret experiments in their town.",
+    "releaseYear": 2022,
+    "ageRestriction": "16+",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "seasons": [
+      {
+  "seasonName": "Season 4",
+  "episodes": [
+    {
+      "id": "stranger-things-s4e1",
+      "episodeTitle": "The Hellfire Club",
+      "episodeDescription": "The gang faces new dangers and mysteries in Hawkins.",
+      "episodeNumber": 1,
+      "duration": 77,
+      "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep1.jpg",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+    },
+    {
+      "id": "stranger-things-s4e2",
+      "episodeTitle": "Vecna's Curse",
+      "episodeDescription": "The group investigates strange visions.",
+      "episodeNumber": 2,
+      "duration": 70,
+      "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep2.jpg",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+    },
+    {
+      "id": "stranger-things-s4e3",
+      "episodeTitle": "Secrets of Hawkins",
+      "episodeDescription": "Hidden truths come to light beneath the town.",
+      "episodeNumber": 3,
+      "duration": 68,
+      "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep3.jpg",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+    }
+  ]
+},
+
+      {
+  "seasonName": "Season 3",
+  "episodes": [
+    {
+      "id": "stranger-things-s3e1",
+      "episodeTitle": "Suzie, Do You Copy?",
+      "episodeDescription": "Strange power outages spark paranoia.",
+      "episodeNumber": 1,
+      "duration": 51,
+      "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep2.jpg",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+    },
+    {
+      "id": "stranger-things-s3e2",
+      "episodeTitle": "The Mall Rats",
+      "episodeDescription": "The gang explores Starcourt Mall.",
+      "episodeNumber": 2,
+      "duration": 53,
+      "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep1.jpg",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+    },
+    {
+      "id": "stranger-things-s3e3",
+      "episodeTitle": "Battle at Starcourt",
+      "episodeDescription": "A confrontation brews in the mall.",
+      "episodeNumber": 3,
+      "duration": 56,
+      "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep4.jpg",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+    }
+  ]
+}
+    ]
+  },
+  {
+    "id": "media-8",
+    "type": "TV_SERIES",
+    "title": "The Witcher",
+    "description": "Geralt of Rivia struggles to find his place in a world where people often prove more wicked than beasts.",
+    "releaseYear": 2023,
+    "ageRestriction": "18+",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "seasons": [
+      {
+        "seasonName": "Season 3",
+        "episodes": [
+          {
+            "id": "witcher-s3e1",
+            "episodeTitle": "Shaerrawedd",
+            "episodeDescription": "Geralt protects Ciri while Yennefer tries to help her harness magic.",
+            "episodeNumber": 1,
+            "duration": 64,
+            "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep2.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+          }
+        ]
+      },
+      {
+        "seasonName": "Season 2",
+        "episodes": [
+          {
+            "id": "witcher-s2e1",
+            "episodeTitle": "A Grain of Truth",
+            "episodeDescription": "Geralt sets out to find Ciri after their fateful meeting.",
+            "episodeNumber": 1,
+            "duration": 62,
+            "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep1.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "media-9",
+    "type": "TV_SERIES",
+    "title": "Loki",
+    "description": "Loki resumes his role as the God of Mischief in a new timeline after stealing the Tesseract.",
+    "releaseYear": 2021,
+    "ageRestriction": "13+",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/voHUmluYmKyleFkTu3lOXQG702u.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "seasons": [
+      {
+        "seasonName": "Season 2",
+        "episodes": [
+          {
+            "id": "loki-s2e1",
+            "episodeTitle": "Ouroboros",
+            "episodeDescription": "Loki teams up with Mobius to prevent chaos.",
+            "episodeNumber": 1,
+            "duration": 55,
+            "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep4.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+          }
+        ]
+      },
+      {
+        "seasonName": "Season 1",
+        "episodes": [
+          {
+            "id": "loki-s1e1",
+            "episodeTitle": "Glorious Purpose",
+            "episodeDescription": "Loki is recruited by the TVA to help fix the timeline he broke.",
+            "episodeNumber": 1,
+            "duration": 51,
+            "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep3.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "media-10",
+    "type": "TV_SERIES",
+    "title": "House of the Dragon",
+    "description": "The Targaryen dynasty fights for the Iron Throne in this Game of Thrones prequel.",
+    "releaseYear": 2022,
+    "ageRestriction": "18+",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/z2yahl2uefxDCl0nogcRBstwruJ.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "seasons": [
+      {
+        "seasonName": "Season 2",
+        "episodes": [
+          {
+            "id": "house-dragon-s2e1",
+            "episodeTitle": "A Son for a Son",
+            "episodeDescription": "Rhaenyra plans her next move in the war for the throne.",
+            "episodeNumber": 1,
+            "duration": 65,
+            "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep2.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+          }
+        ]
+      },
+      {
+        "seasonName": "Season 1",
+        "episodes": [
+          {
+            "id": "house-dragon-s1e1",
+            "episodeTitle": "The Heirs of the Dragon",
+            "episodeDescription": "A succession crisis begins in the Targaryen family.",
+            "episodeNumber": 1,
+            "duration": 68,
+            "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep4.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "media-11",
+    "type": "TV_SERIES",
+    "title": "Squid Game",
+    "description": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games for a tempting prize — but the stakes are deadly.",
+    "releaseYear": 2021,
+    "ageRestriction": "18+",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "seasons": [
+      {
+        "seasonName": "Season 2",
+        "episodes": [
+          {
+            "id": "squid-game-s2e1",
+            "episodeTitle": "The New Game Begins",
+            "episodeDescription": "The deadly competition returns with new challenges.",
+            "episodeNumber": 1,
+            "duration": 62,
+            "episodeThumbnail": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          }
+        ]
+      },
+      {
+        "seasonName": "Season 1",
+        "episodes": [
+          {
+            "id": "squid-game-s1e1",
+            "episodeTitle": "Red Light, Green Light",
+            "episodeDescription": "A deadly survival game begins as players compete in a twisted version of childhood games.",
+            "episodeNumber": 1,
+            "duration": 60,
+            "episodeThumbnail": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+          }
+          
+        ]
+      }
+    ]
+  },
+  {
+    "id": "media-12",
+    "type": "MOVIE",
+    "title": "Dune: Part Two",
+    "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against conspirators who destroyed his family.",
+    "releaseYear": 2024,
+    "ageRestriction": "PG-13",
+    "duration": 166,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/8uUU2pxm6IYZw8UgnKJyx7Dqwu9.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+  },
+  {
+    "id": "media-13",
+    "type": "TV_SERIES",
+    "title": "The Mandalorian",
+    "description": "A lone bounty hunter makes his way through the outer reaches of the galaxy, far from the authority of the New Republic.",
+    "releaseYear": 2019,
+    "ageRestriction": "14+",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "seasons": [
+      {
+        "seasonName": "Season 1",
+        "episodes": [
+          {
+            "id": "mandalorian-s1e1",
+            "episodeTitle": "Chapter 1: The Mandalorian",
+            "episodeDescription": "A Mandalorian bounty hunter tracks a target for a well-paying client.",
+            "episodeNumber": 1,
+            "duration": 39,
+            "episodeThumbnail": "https://image.tmdb.org/t/p/w500/9ijMGlJKqcslswWUzTEwScm82Gs.jpg",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "media-14",
+    "type": "MOVIE",
+    "title": "Oppenheimer",
+    "description": "The story of J. Robert Oppenheimer and the creation of the atomic bomb that changed the course of history.",
+    "releaseYear": 2023,
+    "ageRestriction": "R",
+    "duration": 180,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+{
+    "id": "media-15",
+    "type": "MOVIE",
+    "title": "Mission: Impossible – Dead Reckoning Part One",
+    "description": "Ethan Hunt and the IMF team face their most dangerous mission yet: tracking down a terrifying new weapon before it falls into the wrong hands.",
+    "releaseYear": 2023,
+    "ageRestriction": "13+",
+    "duration": 163,
+    "thumbnail": "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+    "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+  },
+  {
+  "id": "media-16",
+  "type": "MOVIE",
+  "title": "The Marvels",
+  "description": "Carol Danvers teams up with Monica Rambeau and Kamala Khan after their powers become entangled.",
+  "releaseYear": 2023,
+  "ageRestriction": "13+",
+  "duration": 105,
+  "thumbnail": "https://image.tmdb.org/t/p/w500/vBZ0qvaRxqEhZwl6LWmruJqWE8Z.jpg",
+  "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+  "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+},
+{
+  "id": "media-17",
+  "type": "TV_SERIES",
+  "title": "Wednesday",
+  "description": "Wednesday Addams investigates a series of murders while navigating life at Nevermore Academy.",
+  "releaseYear": 2022,
+  "ageRestriction": "16+",
+  "thumbnail": "https://image.tmdb.org/t/p/w500/9z256FFPDsL7kSVJ9oyLELaN1ph.jpg",
+  "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+  "seasons": [
+    {
+      "seasonName": "Season 2",
+      "episodes": [
+        {
+          "id": "wednesday-s2e1",
+          "episodeTitle": "The Dark Return",
+          "episodeDescription": "Wednesday uncovers new mysteries at Nevermore as darkness rises.",
+          "episodeNumber": 1,
+          "duration": 48,
+          "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep3.jpg",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        }
+      ]
+    },
+    {
+      "seasonName": "Season 1",
+      "episodes": [
+        {
+          "id": "wednesday-s1e1",
+          "episodeTitle": "Wednesday's Child is Full of Woe",
+          "episodeDescription": "Wednesday joins Nevermore Academy and makes a dark impression.",
+          "episodeNumber": 1,
+          "duration": 47,
+          "episodeThumbnail": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/netflix/ep4.jpg",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "media-18",
+  "type": "MOVIE",
+  "title": "Wonka",
+  "description": "A young Willy Wonka sets out to become the world's greatest chocolatier in this whimsical origin story.",
+  "releaseYear": 2023,
+  "ageRestriction": "PG",
+  "duration": 116,
+  "thumbnail": "https://image.tmdb.org/t/p/w500/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+  "trailer": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+  "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+}
+
+]
